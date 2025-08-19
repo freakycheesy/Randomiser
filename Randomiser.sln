@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Randomiser", "Randomiser\Randomiser.csproj", "{060652E5-9AF2-4D55-AEFC-02761B421187}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{060652E5-9AF2-4D55-AEFC-02761B421187}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{060652E5-9AF2-4D55-AEFC-02761B421187}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{060652E5-9AF2-4D55-AEFC-02761B421187}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{060652E5-9AF2-4D55-AEFC-02761B421187}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0C668B66-D4E1-494F-A96D-472B9CE7C3F9}
+	EndGlobalSection
+EndGlobal
